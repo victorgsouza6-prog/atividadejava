@@ -1,47 +1,58 @@
-// ================= PARTE 1 =================
-let notas1 = [];
-notas1.push(10);
-notas1.push(9);
-notas1.push(8);
-notas1.push(7);
 
-let soma1 = notas1[1] + notas1[3];
-console.log("Soma específica: " + soma1);
+//1
+let numero = 5;
 
-// ================= PARTE 2 =================
-let notas2 = [];
-notas2.push(5);
-notas2.push(10);
-
-let soma2 = 0;
-for (let i = 0; i < notas2.length; i++) {
-  soma2 += notas2[i];
+for (let i = 1; i <= 10; i++) {
+    console.log(numero + " x " + i + " = " + (numero * i));
 }
 
-let media = soma2 / notas2.length;
-console.log("A média é: " + media);
 
-// ================= PARTE 3 =================
-let frutas = ["maça", "banana", "abacaxi"]; // string
-let idade = [19, 50, 14, 25]; // int
-let presenca = [true, false, false, true]; // bool
+//2
+let lista = [1, 2, 3, 4, 5, 6];
 
-let pessoas = [
-  { nome: "Eduardo", idade: 20 },
-  { nome: "Felipe", idade: 20 },
-  { nome: "Ivne", idade: 20 },
-  { nome: "Pietro", idade: 20 },
-];
+for (let i in lista) {
+    if (lista[i] % 2 === 0) {
+        console.log(lista[i]);
+    }
+}
 
-// Operações com array frutas
-frutas.push("Ameixa"); // adiciona no final
-console.log("Após push:", frutas);
+//3
+let nomes = ["Victor", "Joao", "Vanessa", "Maria"];
 
-frutas.pop(); // remove último
-console.log("Após pop:", frutas);
+for (let i in nomes) {
+    if (nomes[i][0] === "V") {
+        console.log(nomes[i]);
+    }
+}
 
-frutas.shift(); // remove primeiro
-console.log("Após shift:", frutas);
+//4
+let pares = [];
 
-frutas.unshift("banana"); // adiciona no início
-console.log("Após unshift:", frutas);
+for (let i = 10; i <= 50; i++) {
+    if (i % 2 === 0) {
+        pares.push(i);
+    }
+}
+
+console.log(pares);
+
+//5
+let medias = [2, 7, 3, 8, 10, 4];
+
+for (let i in medias) {
+    if (medias[i] < 5) {
+        console.log(medias[i]);
+    }
+}
+
+//6
+let notas = [2, 7, 3, 8, 10, 4];
+let maior = notas[0];
+
+for (let i in notas) {
+    if (notas[i] > maior) {
+        maior = notas[i];
+    }
+}
+
+console.log("Maior nota:", maior);
